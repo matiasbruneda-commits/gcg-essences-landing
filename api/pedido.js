@@ -36,7 +36,6 @@ export default async function handler(req, res) {
     }
 
     const fields = {
-      "Fecha": new Date().toISOString(),
       "Cliente": cliente,
       "WhatsApp": whatsapp,
       "Dirección": direccion,
