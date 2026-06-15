@@ -649,7 +649,7 @@ function validate(){
   return {name, phone, address, pay, items, total, productosTexto};
 }
 
-const WHATSAPP_NUMBER = ''; // Opcional: poner número con código de país, ej: 5491163540404
+const WHATSAPP_NUMBER = '5491163540404';
 
 function summary(data){
   return `Nuevo pedido GCG Essences%0A%0ACliente: ${encodeURIComponent(data.name)}%0AWhatsApp: ${encodeURIComponent(data.phone)}%0ADirección/Zona: ${encodeURIComponent(data.address)}%0APago: ${encodeURIComponent(data.pay)}%0A%0AProductos:%0A${encodeURIComponent(data.productosTexto)}%0A%0ATotal: ${encodeURIComponent(money(data.total))}`;
